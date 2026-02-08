@@ -1,0 +1,122 @@
+{
+  "Mojito": {
+    "alcohol_type": "Rum",
+    "ingridients": ["White rum 50 ml", "Sugar syrup 30 ml", "Mint leaves 6-8", "Lime juice 20 ml", "Soda water 100 ml"],
+    "recipe": "Muddle mint leaves with rum in a highball glass. Add sugar syrup and lime juice, fill with ice, top with soda water and stir gently.",
+    "image": "AgACAgIAAxkBAAIFVmmIeVXYaZ1FoOtlkU2c04adSqBiAAKsEmsbr79ISBGS7TVNe9UrAQADAgADeQADOgQ"
+  },
+  "Negroni": {
+    "alcohol_type": "Gin",
+    "ingridients": ["Gin 30 ml", "Campari 30 ml", "Sweet vermouth 30 ml"],
+    "recipe": "Stir all ingridients with ice and strain into a rocks glass with ice.",
+    "image": "AgACAgIAAxkBAAIFT2mIdYNqz3Qt6ZzUw-B-9gyYO9jeAAKREmsbr79ISBvG5hN7i3wlAQADAgADeQADOgQ"
+  },
+  "Margarita": {
+    "alcohol_type": "Tequila",
+    "ingridients": ["Tequila 50 ml", "Triple Sec 25 ml", "Lime juice 25 ml"],
+    "recipe": "Shake with ice and strain into a salt-rimmed cocktail glass.",
+    "image": "AgACAgIAAxkBAAIFWGmIeeqsyAcGgC2zjD-xFpqLTjpYAAK4Emsbr79ISBKd5MwhqF-zAQADAgADeQADOgQ"
+  },
+  "Whisky sour": {
+    "alcohol_type": "Bourbon",
+    "ingridients": ["Bourbon 50 ml", "Lemon juice 25 ml", "Sugar syrup 20 ml", "Egg white (optional)", "Angostura bitters 2 dashes"],
+    "recipe": "Shake bourbon, lemon juice, sugar syrup and egg white without ice (dry shake), then shake again with ice. Strain into a rocks glass with ice, add bitters.",
+    "image": "AgACAgIAAxkBAAIFWmmIezbTTB4L0XlgJOfzGbQDyCTUAALGEmsbr79ISG803B0sxtsfAQADAgADeQADOgQ"
+  },
+  "Clover club": {
+    "alcohol_type": "Gin",
+    "ingridients": ["Gin 45 ml", "Lemon juice 15 ml", "Raspberry syrup 15 ml", "Egg white (optional)"],
+    "recipe": "Shake all ingridients with ice and strain into a chilled coupe glass.",
+    "image": "AgACAgIAAxkBAAIFWmmIezbTTB4L0XlgJOfzGbQDyCTUAALGEmsbr79ISG803B0sxtsfAQADAgADeQADOgQ"
+  },
+  "Espresso martini": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 40 ml", "Coffee liqueur (Kahlua) 20 ml", "Fresh espresso 30 ml", "Sugar syrup 10 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a martini glass.",
+    "image": "AgACAgIAAxkBAAIFXmmIe-Yuc5602J6uEWEhCNlNUTrAAALVEmsbr79ISNq1LtVGe_qNAQADAgADeQADOgQ"
+  },
+  "Aperol spritz": {
+    "alcohol_type": "Liquor",
+    "ingridients": ["Aperol 60 ml", "Prosecco 90 ml", "Soda water 30 ml"],
+    "recipe": "Build in a large wine glass filled with ice. Garnish with an orange slice.",
+    "image": "AgACAgIAAxkBAAIFYGmIfJz410LmUH1DaLvJHtYGlu0eAALkEmsbr79ISPiUV-aYQIadAQADAgADeQADOgQ"
+  },
+  "Bloody mary": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 50 ml", "Tomato juice 90 ml", "Lemon juice 15 ml", "Worcestershire sauce 2-3 dashes", "Tabasco 2 dashes", "Salt", "Pepper"],
+    "recipe": "Build ingridients in a highball glass with ice, stir gently. Garnish with celery stick and lemon wedge.",
+    "image": "AgACAgIAAxkBAAIFYGmIfJz410LmUH1DaLvJHtYGlu0eAALkEmsbr79ISPiUV-aYQIadAQADAgADeQADOgQ"
+  },
+  "Bee's knees": {
+    "alcohol_type": "Gin",
+    "ingridients": ["Gin 50 ml", "Lemon juice 20 ml", "Honey syrup 20 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a chilled cocktail glass.",
+    "image": "AgACAgIAAxkBAAIFZGmIfTN00sO-LDA5fdqC7svBvdwvAALpEmsbr79ISNHWb2dQjIoyAQADAgADeQADOgQ"
+  },
+  "Bellini": {
+    "alcohol_type": "Sparkling wine",
+    "ingridients": ["Peach purée 60 ml", "Prosecco 90 ml"],
+    "recipe": "Pour peach purée into a flute and top with prosecco. Stir gently.",
+    "image": "AgACAgIAAxkBAAIFZmmIfaC-8rd3MP2lrAnqI3M_Tj9xAALvEmsbr79ISNJfZYo-jogAAQEAAwIAA3kAAzoE"
+  },
+  "White russian": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 50 ml", "Coffee liqueur 25 ml", "Cream 25 ml"],
+    "recipe": "Build vodka and coffee liqueur over ice in an old fashioned glass. Float cream on top.",
+    "image": "AgACAgIAAxkBAAIFZmmIfaC-8rd3MP2lrAnqI3M_Tj9xAALvEmsbr79ISNJfZYo-jogAAQEAAwIAA3kAAzoE"
+  },
+  "Cosmopolitan": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka Citron 40 ml", "Triple Sec 15 ml", "Cranberry juice 30 ml", "Lime juice 15 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a chilled martini glass. Garnish with lime wheel.",
+    "image": "AgACAgIAAxkBAAIFemmIgN2WA0ksvj__xbLIrtEBajIBAAJ6E2sbr79ISMMvJMZa_u7QAQADAgADeQADOgQ"
+  },
+  "Moscow mule": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 50 ml", "Ginger beer 100 ml", "Lime juice 10 ml"],
+    "recipe": "Build in a copper mug with ice, stir gently. Garnish with lime wedge.",
+    "image": "AgACAgIAAxkBAAIFfGmIgY0bEcltuxjcagW6N0T8mSISAAJ_E2sbr79ISGtdjvk9PV3XAQADAgADeQADOgQ"
+  },
+  "White lady": {
+    "alcohol_type": "Gin",
+    "ingridients": ["Gin 40 ml", "Triple Sec 30 ml", "Lemon juice 20 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a cocktail glass.",
+    "image": "AgACAgIAAxkBAAIFfmmIghkpBs6Sx5QZBwaDdo_OQSHOAAKEE2sbr79ISAa5TMCU0hNhAQADAgADeQADOgQ"
+  },
+  "Tequila sunrise": {
+    "alcohol_type": "Tequila",
+    "ingridients": ["Tequila 50 ml", "Orange juice 100 ml", "Grenadine 10 ml"],
+    "recipe": "Build tequila and orange juice in a highball glass with ice. Slowly pour grenadine to create gradient effect.",
+    "image": "AgACAgIAAxkBAAIFgGmIglOS154IAQj0pmfuEe9Z_7L8AAKJE2sbr79ISCTq4DnbbnUMAQADAgADeQADOgQ"
+  },
+  "Screwdriver": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 50 ml", "Orange juice 100 ml"],
+    "recipe": "Build in a highball glass with ice. Stir gently.",
+    "image": "AgACAgIAAxkBAAIFgmmIgoqrJVvFnkr2Rlp90BD3XKW1AAKLE2sbr79ISCbgyBL-xVn8AQADAgADeQADOgQ"
+  },
+  "Daiquiri": {
+    "alcohol_type": "Rum",
+    "ingridients": ["White rum 50 ml", "Lime juice 25 ml", "Sugar syrup 15 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a chilled cocktail glass.",
+    "image": "AgACAgIAAxkBAAIFhGmIgraxC2RoTg6z6URMdiLy4VI3AAKME2sbr79ISII2GwpNtuY9AQADAgADeQADOgQ"
+  },
+  "Aviation": {
+    "alcohol_type": "Gin",
+    "ingridients": ["Gin 45 ml", "Maraschino liqueur 15 ml", "Crème de Violette 5 ml", "Lemon juice 15 ml"],
+    "recipe": "Shake all ingridients with ice and strain into a chilled cocktail glass.",
+    "image": "AgACAgIAAxkBAAIFhmmIgv94S8ol35-jbKsrSAdvQs9aAAKOE2sbr79ISGEZ-tXlua_5AQADAgADeQADOgQ"
+  },
+  "Dirty martini": {
+    "alcohol_type": "Vodka",
+    "ingridients": ["Vodka 60 ml", "Dry vermouth 10 ml", "Olive brine 10 ml"],
+    "recipe": "Stir all ingridients with ice and strain into a martini glass. Garnish with olive.",
+    "image": "AgACAgIAAxkBAAIFiGmIgy_c1HMFYm1GSNQQoz4b23dFAAKRE2sbr79ISBhr19RpOnIPAQADAgADeQADOgQ"
+  },
+  "Fernandito": {
+    "alcohol_type": "Liquor",
+    "ingridients": ["Fernet 50 ml", "Cola 100 ml"],
+    "recipe": "Build in a highball glass with ice. Stir gently.",
+    "image": "AgACAgIAAxkBAAIFimmIg3HyLGKWzvGrYy0xEcTMyqKJAAKUE2sbr79ISC7g4iWyIsK2AQADAgADeQADOgQ"
+  }
+}
